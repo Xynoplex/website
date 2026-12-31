@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xynoplex · Knowledge base directory</title>
+  <meta name="description" content="Explore public Xynos Logos knowledge bases. Browse the original sources, clone a collection and run it locally with Xynoros.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="directory">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="lens" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+    <symbol id="image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m4 18 5-5 3 3 5-6 4 5"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5ZM14 2v6h5M9 12h6m-6 5h6"/></symbol>
+    <symbol id="terminal" viewBox="0 0 24 24"><path d="m4 5 7 7-7 7m9-1h7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to directory</a>
+  <header>
+    <div class="wrap mast">
+      <a class="wordmark" href="#directory"><img src="assets/mark.svg" alt="" width="44" height="40">Xynoplex</a>
+      <nav aria-label="Main">
+        <a href="#directory">Directory</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/Xynoplex/knowledge-bases">GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+      </nav>
+      <button type="button" class="mode" hidden aria-label="Switch to dark theme"><svg aria-hidden="true"><use href="#moon"/></svg></button>
+      <a class="button outline suggest" href="https://github.com/Xynoplex/knowledge-bases/issues/new"><svg aria-hidden="true"><use href="#plus"/></svg>Suggest a collection</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section aria-labelledby="title">
+      <div class="intro">
+        <h1 id="title">Knowledge base <em>directory</em></h1>
+        <p>Explore public <a href="https://xynolog.com">Xynos Logos</a> collections you can clone and run with <a href="https://xynoros.com">Xynoros</a>.</p>
+        <search hidden>
+          <svg aria-hidden="true"><use href="#lens"/></svg>
+          <input type="search" aria-keyshortcuts="/" aria-label="Search collections and sources" placeholder="Find collections or sources…" autocomplete="off">
+          <kbd aria-hidden="true">/</kbd>
+        </search>
+      </div>
+
+      <div class="wrap results">
+        <p role="status" class="count"></p>
+        <div hidden id="empty">
+          <h2>No matching collections</h2>
+          <p>Try a topic like “Iowa” or a source like “Clara Turner”.</p>
+          <button class="button outline" type="button">Clear search</button>
+        </div>
+        <article id="synthetic-family" aria-labelledby="family-title">
+          <div class="cover">
+            <img src="assets/iowa.webp" alt="Woodcut-style illustration of a windmill and a red barn among rolling Iowa wheat fields." width="1280" height="853" fetchpriority="high">
+          </div>
+          <div class="summary">
+            <p class="subject">History &amp; genealogy</p>
+            <h2 id="family-title">Synthetic family history</h2>
+            <p>A grasshopper plague sweeps across Iowa in 1873. Follow the fictional Turner family as they rebuild their farm and organize aid for their neighbors.</p>
+            <ul class="inventory" aria-label="Collection contents">
+              <li><svg aria-hidden="true"><use href="#book"/></svg>4 biographies</li>
+              <li><svg aria-hidden="true"><use href="#image"/></svg>2 photographs</li>
+              <li><svg aria-hidden="true"><use href="#file"/></svg>2 articles</li>
+            </ul>
+            <div class="actions">
+              <a class="button primary" href="https://github.com/pingel-org/synthetic-family" data-dialog="family-sources">Explore collection <svg aria-hidden="true"><use href="#next"/></svg></a>
+              <a class="button outline" href="https://github.com/pingel-org/synthetic-family#quick-start" data-dialog="family-run"><svg aria-hidden="true"><use href="#terminal"/></svg>Run locally</a>
+            </div>
+          </div>
+
+          <dialog id="family-sources" aria-labelledby="sources-heading">
+            <form method="dialog"><button aria-label="Close" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></form>
+            <p class="subject">8 sources</p>
+            <h2 id="sources-heading">Synthetic family history</h2>
+            <p>How did the family respond when grasshoppers destroyed the crops? Compare the 1873 entries for Elias Turner and Margaret Hale, then read the article about the plague.</p>
+            <div class="sources">
+              <section>
+                <h3>Biographies</h3>
+                <a href="https://github.com/pingel-org/synthetic-family/blob/main/bios/Elias_Turner.md">Elias Turner</a>
+                <a href="https://github.com/pingel-org/synthetic-family/blob/main/bios/Margaret_Hale.md">Margaret Hale</a>
+                <a href="https://github.com/pingel-org/synthetic-family/blob/main/bios/Clara_Turner.md">Clara Turner</a>
+                <a href="https://github.com/pingel-org/synthetic-family/blob/main/bios/Thomas_Turner.md">Thomas Turner</a>
+              </section>
+              <section>
+                <h3>Photographs</h3>
+                <a href="https://github.com/pingel-org/synthetic-family/blob/main/photos/family_on_farm_photo.jpg">Family on the farm</a>
+                <a href="https://github.com/pingel-org/synthetic-family/blob/main/photos/grave.jpg">Grave</a>
+              </section>
+              <section>
+                <h3>Articles</h3>
+                <a href="https://github.com/pingel-org/synthetic-family/blob/main/generated/grasshopper-plague.md">Grasshopper Plague</a>
+                <a href="https://github.com/pingel-org/synthetic-family/blob/main/generated/iowa.md">Iowa</a>
+              </section>
+            </div>
+            <div class="actions">
+              <a class="button primary" href="https://github.com/pingel-org/synthetic-family">View on GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+              <button class="button outline" data-dialog="family-run"><svg aria-hidden="true"><use href="#terminal"/></svg>Run locally</button>
+            </div>
+          </dialog>
+
+          <dialog id="family-run" aria-labelledby="run-heading">
+            <form method="dialog"><button aria-label="Close" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></form>
+            <p class="subject">Synthetic family history</p>
+            <h2 id="run-heading">Run locally</h2>
+            <p><a href="https://github.com/Xynoros/docs/blob/main/QUICK-START.md#1-install">Install Xynoros</a> and start your container runtime. Clone the collection and start it with a local model.</p>
+            <pre><code>git clone https://github.com/pingel-org/synthetic-family.git
+cd synthetic-family
+xynoros start --config ollama-gemma</code></pre>
+            <p>On your first visit, create an account. Replace the example email with your own.</p>
+            <pre><code>xynoros useradd --email you@example.com</code></pre>
+            <p>Sign in and search for references to the grasshopper plague.</p>
+            <pre><code>xynoros login
+xynoros match --search "grasshopper"</code></pre>
+            <p>Run <code>xynoros stop</code> when you finish. The <a href="https://github.com/pingel-org/synthetic-family#quick-start">project guide</a> covers hosted models and Codespaces.</p>
+          </dialog>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap about" id="about" aria-labelledby="about-heading">
+      <div>
+        <h2 id="about-heading">About Xynoplex</h2>
+        <p>Xynoplex is a directory of public knowledge bases. Each collection keeps its sources, annotations and links together in a Git repository.</p>
+        <p><a href="https://xynolog.com">Xynos Logos</a> defines the open format and protocol. <a href="https://xynoros.com">Xynoros</a>, its open-source reference implementation, lets you explore and extend a copy on your own machine.</p>
+      </div>
+      <div class="contribute">
+        <a href="https://github.com/Xynoros/docs/blob/main/QUICK-START.md">
+          <strong>Start your own collection <svg aria-hidden="true"><use href="#external"/></svg></strong>
+          Follow the Xynoros guide from a single paper to a working knowledge base.
+        </a>
+        <a href="https://github.com/Xynoplex/knowledge-bases/issues/new">
+          <strong>Suggest a collection <svg aria-hidden="true"><use href="#external"/></svg></strong>
+          Share a public repository, how to run it and one thing visitors can try.
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="wordmark" href="#directory"><img src="assets/mark.svg" alt="" width="44" height="40">Xynoplex</a>
+    <a href="https://github.com/Xynoplex/knowledge-bases">Directory on GitHub</a>
+    <a href="https://github.com/Xynoplex/website">Website source</a>
+  </footer>
+</body>
+</html>

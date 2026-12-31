@@ -1,0 +1,45 @@
+name: Website
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: Xynoplex/knowledge-bases
+          path: directory
+      - run: python3 scripts/check.py --directory directory/README.md
+      - run: node --check site.js
+
+  publish:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    concurrency: pages
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - name: Stage static files
+        run: |
+          mkdir _site
+          cp -R index.html site.js style.css assets _site/
+      - uses: actions/upload-pages-artifact@v3.0.1
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4.0.5
