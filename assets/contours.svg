@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 410" fill="none" stroke="#aa754a" stroke-width=".8">
+  <defs>
+    <path id="ring" d="M-260 8C-250-95-178-95-147-152S-77-219 10-178 52-82 137-70 248-4 206 47 179 106 166 145 111 207 54 195 9 149-45 133-153 178-205 139-266 83-260 8Z" vector-effect="non-scaling-stroke"/>
+  </defs>
+  <g transform="translate(-104 90) rotate(-18)">
+    <use href="#ring" transform="scale(0.520)"/>
+    <use href="#ring" transform="scale(0.571)"/>
+    <use href="#ring" transform="scale(0.622)"/>
+    <use href="#ring" transform="scale(0.673)"/>
+    <use href="#ring" transform="scale(0.724)"/>
+    <use href="#ring" transform="scale(0.775)"/>
+    <use href="#ring" transform="scale(0.826)"/>
+    <use href="#ring" transform="scale(0.877)"/>
+    <use href="#ring" transform="scale(0.928)"/>
+    <use href="#ring" transform="scale(0.979)"/>
+    <use href="#ring" transform="scale(1.030)"/>
+    <use href="#ring" transform="scale(1.081)"/>
+    <use href="#ring" transform="scale(1.132)"/>
+    <use href="#ring" transform="scale(1.183)"/>
+    <use href="#ring" transform="scale(1.234)"/>
+    <use href="#ring" transform="scale(1.285)"/>
+    <use href="#ring" transform="scale(1.336)"/>
+    <use href="#ring" transform="scale(1.387)"/>
+    <use href="#ring" transform="scale(1.438)"/>
+    <use href="#ring" transform="scale(1.489)"/>
+    <use href="#ring" transform="scale(1.540)"/>
+    <use href="#ring" transform="scale(1.591)"/>
+    <use href="#ring" transform="scale(1.642)"/>
+    <use href="#ring" transform="scale(1.693)"/>
+    <use href="#ring" transform="scale(1.744)"/>
+    <use href="#ring" transform="scale(1.795)"/>
+    <use href="#ring" transform="scale(1.846)"/>
+    <use href="#ring" transform="scale(1.897)"/>
+    <use href="#ring" transform="scale(1.948)"/>
+    <use href="#ring" transform="scale(1.999)"/>
+    <use href="#ring" transform="scale(2.050)"/>
+    <use href="#ring" transform="scale(2.101)"/>
+    <use href="#ring" transform="scale(2.152)"/>
+    <use href="#ring" transform="scale(2.203)"/>
+    <use href="#ring" transform="scale(2.254)"/>
+    <use href="#ring" transform="scale(2.305)"/>
+    <use href="#ring" transform="scale(2.356)"/>
+    <use href="#ring" transform="scale(2.407)"/>
+    <use href="#ring" transform="scale(2.458)"/>
+    <use href="#ring" transform="scale(2.509)"/>
+    <use href="#ring" transform="scale(2.560)"/>
+    <use href="#ring" transform="scale(2.611)"/>
+  </g>
+</svg>
