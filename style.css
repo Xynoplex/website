@@ -1,55 +1,10 @@
-@font-face {
-  font-family: "Source Serif";
-  src: url("assets/source-serif-4-latin-standard-normal.woff2") format("woff2");
-  font-weight: 200 900;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Source Serif";
-  src: url("assets/source-serif-4-latin-standard-italic.woff2") format("woff2");
-  font-style: italic;
-  font-weight: 200 900;
-  font-display: swap;
-}
-@font-face {
-  font-family: "DM Sans";
-  src: url("assets/dm-sans-latin-wght-normal.woff2") format("woff2");
-  font-weight: 100 1000;
-  font-display: swap;
-}
-
-:root {
-  color-scheme: light;
-  --paper: #faf7f0;
-  --card: #fffdf8;
-  --ink: #202a30;
-  --text: #494c4b;
-  --muted: #6e6a62;
-  --accent: #b23f19;
-  --button: #b6421e;
-  --line: #ded7c9;
-  --border: #cbc3b6;
-  --shade: #49290c0a;
-  --serif: "Source Serif", Georgia, serif;
-}
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --paper: #151d20;
-  --card: #202a2e;
-  --ink: #fcf4e4;
-  --text: #d0cec4;
-  --muted: #bab7ad;
-  --accent: #ff9b6f;
-  --line: #3e494b;
-  --border: #5c6666;
-  --shade: #0001;
-}
+@import url("brand/brand.css");
 * { box-sizing: border-box }
 body {
   margin: 0;
   color: var(--text);
   background: var(--paper);
-  font: 400 17px/1.6 "DM Sans", system-ui, sans-serif;
+  font: 400 17px/1.6 var(--sans);
 }
 .wrap { width: min(1120px, 89%); margin-inline: auto }
 [hidden] { display: none !important }
@@ -154,7 +109,7 @@ search {
 search:focus-within { outline: 2px solid var(--accent); outline-offset: 2px }
 input[type="search"] { min-width: 0; flex: 1; color: var(--ink); font-size: 16px; height: 100%; outline: none }
 input::placeholder { color: var(--muted); opacity: 1 }
-kbd { border: 1px solid var(--line); border-radius: 4px; padding: 0 8px; font: 14px/24px "DM Sans", sans-serif; background: var(--paper) }
+kbd { border: 1px solid var(--line); border-radius: 4px; padding: 0 8px; font: 14px/24px var(--sans); background: var(--paper) }
 search:focus-within kbd, input:not(:placeholder-shown) + kbd { display: none }
 
 .count:not(:empty) { margin-bottom: 15px; font-size: 15px }
