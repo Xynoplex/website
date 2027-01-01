@@ -10,7 +10,8 @@ Use this repository for the website’s design, navigation and code. Add or upda
 
 ## Preview and check
 
-Open `index.html` directly or run `python3 -m http.server 8000` and visit
+Clone with `--recurse-submodules`, or run `git submodule update --init`, then
+open `index.html` directly or run `python3 -m http.server 8000` and visit
 [localhost](http://localhost:8000). The directory is static. Search, dialogs,
 copy buttons and theme switching run in the browser. Without JavaScript,
 the two main collection links go directly to the repository and its quick start.
@@ -37,12 +38,12 @@ Check that the links still resolve in the collection's own repository.
 ## Publish
 
 With GitHub Actions selected as the Pages source, run the Website workflow
-manually on main. It publishes only `index.html`, `style.css`, `site.js` and
-`assets/`.
+manually on main. It publishes the site and brand files pinned at `brand/`.
 
 ## Artwork and typography
 
-The book mark and contour lines are local SVGs. The Iowa scene is an
-AI-generated illustration for this site, separate from the collection's
-photographs. Source Serif 4 and DM Sans are self-hosted Latin subsets from
-Fontsource. Their SIL Open Font Licenses are included in `assets/`.
+The Xynoplex mark, palette, and Source Serif 4 and DM Sans web fonts live in
+the [brand repository](https://github.com/Xynoplex/brand), pinned as a
+submodule at `brand/`. The contour lines and Iowa scene are site-specific
+artwork. The Iowa scene is an AI-generated illustration for this site,
+separate from the collection's photographs.

@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          submodules: recursive
       - uses: actions/checkout@v7.0.1
         with:
           repository: Xynoplex/knowledge-bases
@@ -34,10 +36,14 @@ jobs:
     concurrency: pages
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          submodules: recursive
       - name: Stage static files
         run: |
           mkdir _site
           cp -R index.html site.js style.css assets _site/
+          mkdir -p _site/brand
+          cp -R brand/brand.css brand/fonts brand/src brand/favicons _site/brand/
       - uses: actions/upload-pages-artifact@v3.0.1
         with:
           path: _site
